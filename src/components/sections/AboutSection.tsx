@@ -141,7 +141,7 @@ export default function AboutSection() {
 
                         {/* Headline */}
                         <h3 className="font-display text-2xl md:text-3xl font-semibold text-white-matte mb-5 leading-tight">
-                            Creative Visionary &amp;{" "}
+                            Video &amp; Photo Editor at{" "}
                             <em
                                 className="not-italic"
                                 style={{
@@ -151,7 +151,7 @@ export default function AboutSection() {
                                     backgroundClip: "text",
                                 }}
                             >
-                                Medical Professional
+                                Nexovate Digital
                             </em>
                         </h3>
 
@@ -207,6 +207,7 @@ export default function AboutSection() {
                                 Ventures
                             </p>
                             {[
+                                { label: "Nexovate Digital", url: "https://nexovate-digital.vercel.app/", icon: "/nexovate.png" },
                                 { label: "Yasir Pharmacy", url: "https://yasirpharmacy.com", emoji: "💊" },
                                 { label: "HealthSphere", url: "https://healthsphere.com", emoji: "🌐" },
                             ].map((site) => (
@@ -221,7 +222,13 @@ export default function AboutSection() {
                                         background: "rgba(212,175,55,0.03)",
                                     }}
                                 >
-                                    <span className="text-lg">{site.emoji}</span>
+                                    {site.icon ? (
+                                        <div className="w-5 h-5 rounded-md overflow-hidden bg-white/10">
+                                            <img src={site.icon} alt={site.label} className="w-full h-full object-contain" />
+                                        </div>
+                                    ) : (
+                                        <span className="text-lg">{site.emoji}</span>
+                                    )}
                                     <span className="text-white/70 text-sm group-hover:text-gold-DEFAULT transition-colors duration-300 font-medium flex-1">
                                         {site.label}
                                     </span>

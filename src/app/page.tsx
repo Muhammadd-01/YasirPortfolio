@@ -7,8 +7,11 @@ import PortfolioSection from "@/components/sections/PortfolioSection";
 import TestimonialsSection from "@/components/sections/TestimonialsSection";
 import ContactSection from "@/components/sections/ContactSection";
 import Footer from "@/components/layout/Footer";
+// Import LoadingScreen directly (NOT dynamic/ssr:false) so Next.js SSR-renders
+// the initial black cover in the HTML — prevents any visible flash of page content
+import LoadingScreen from "@/components/layout/LoadingScreen";
 
-// Dynamic imports for client-only components (no SSR)
+// Dynamic imports for browser-only components
 const ThreeBackground = dynamic(
     () => import("@/components/three/ThreeBackground"),
     { ssr: false, loading: () => null }
@@ -16,11 +19,6 @@ const ThreeBackground = dynamic(
 
 const FloatingButtons = dynamic(
     () => import("@/components/layout/FloatingButtons"),
-    { ssr: false, loading: () => null }
-);
-
-const LoadingScreen = dynamic(
-    () => import("@/components/layout/LoadingScreen"),
     { ssr: false, loading: () => null }
 );
 
