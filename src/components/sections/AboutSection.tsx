@@ -207,7 +207,7 @@ export default function AboutSection() {
                                 Ventures
                             </p>
                             {[
-                                { label: "Nexovate Digital", url: "https://nexovate-digital.vercel.app/", icon: "/nexovate.png" },
+                                { label: "Nexovate Digital", url: "https://nexovate-digital.vercel.app/", icon: "/nexovate.jpeg" },
                                 { label: "Yasir Pharmacy", url: "https://yasirpharmacy.com", emoji: "💊" },
                                 { label: "HealthSphere", url: "https://healthsphere.com", emoji: "🌐" },
                             ].map((site) => (
