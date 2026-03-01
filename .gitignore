@@ -1,0 +1,74 @@
+# ===========================
+# Next.js / Node.js Portfolio
+# ===========================
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js build output
+.next/
+out/
+build/
+dist/
+
+# Production build files
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment variables — NEVER commit these
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.user
+*.sln.docstates
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Vercel deployment
+.vercel/
+
+# Static export
+/out/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Temporary / cache
+.cache/
+.temp/
+tmp/
+temp/
+
+# Storybook (if used in future)
+storybook-static/
+
+# Misc
+*.pem
+.eslintcache
+.stylelintcache
